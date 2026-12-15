@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cyber Cacti Robotics | London FIRST LEGO League Team</title>
+  <meta name="description" content="Cyber Cacti Robotics is a student FIRST LEGO League (FLL) team in London, UK. Combining robotics and environmental conservation to protect urban hedgehogs." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <a href="#" class="brand">🌵 Cyber Cacti Robotics</a>
+      <nav>
+        <a href="#webapp">Web App</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="badge">FIRST LEGO League • London, UK</div>
+      <h1>Cyber Cacti Robotics</h1>
+      <p class="tagline">"Combining the environment with Robotics"</p>
+      <p>
+        Hedgehogs are in danger throughout Europe, especially in urban areas such as London. Try our interactive conservation web app and <strong>Hedgehog Dash</strong> game right in your browser!
+      </p>
+      <div class="btn-group">
+        <a href="#webapp" class="btn btn-primary">Launch Cyber Cacti Web App</a>
+        <a href="https://github.com" target="_blank" rel="noopener" class="btn btn-secondary">View Original App Repo</a>
+      </div>
+    </div>
+
+    <section id="webapp">
+      <h2>Cyber Cacti Interactive Web App</h2>
+      <p class="section-sub">Playable on any device directly in your browser—no downloads required.</p>
+
+      <div class="app-shell">
+        <div class="tab-bar">
+          <button class="tab-btn active" data-tab="game">🦔 Hedgehog Dash</button>
+          <button class="tab-btn" data-tab="checklist">✅ Conservation Checklist</button>
+          <button class="tab-btn" data-tab="facts">📚 Hedgehog Facts & FLL Project</button>
+        </div>
+
+        <!-- Tab 1: Hedgehog Dash -->
+        <div id="tab-game" class="tab-panel active game-wrap">
+          <p class="game-instructions">
+            Help the hedgehog cross urban London safely! Press <strong>Space</strong>, <strong>Up Arrow</strong>, or <strong>Tap/Click</strong> the game to jump over garden fences.
+          </p>
+          <canvas id="gameCanvas" width="720" height="220"></canvas>
+          <div class="game-controls">
+            <button id="startBtn" class="btn btn-primary">Start / Restart Game</button>
+            <span id="scoreDisplay" class="score-text">Score: 0 | High Score: 0</span>
+          </div>
+        </div>
+
+        <!-- Tab 2: Conservation Checklist -->
+        <div id="tab-checklist" class="tab-panel">
+          <h3>London Urban Hedgehog Action Checklist</h3>
+          <p class="muted-text">Tick off actions to make your garden or neighbourhood safer for hedgehogs (saves automatically):</p>
+          <div class="progress-bar"><div id="progressFill" class="progress-fill"></div></div>
+          <p id="progressText" class="progress-label">0 of 5 completed (0%)</p>
+
+          <label class="checklist-item"><input type="checkbox" class="hc-box" data-id="1"> <span>Create a 13cm × 13cm "Hedgehog Highway" gap at the bottom of garden fences.</span></label>
+          <label class="checklist-item"><input type="checkbox" class="hc-box" data-id="2"> <span>Leave a shallow dish of fresh water out (never milk—hedgehogs are lactose intolerant!).</span></label>
+          <label class="checklist-item"><input type="checkbox" class="hc-box" data-id="3"> <span>Keep a wild corner of leaves and logs for daytime nesting and winter hibernation.</span></label>
+          <label class="checklist-item"><input type="checkbox" class="hc-box" data-id="4"> <span>Avoid slug pellets and chemical pesticides that harm hedgehogs and their food chain.</span></label>
+          <label class="checklist-item"><input type="checkbox" class="hc-box" data-id="5"> <span>Check long grass before strimming and bonfires before lighting.</span></label>
+        </div>
+
+        <!-- Tab 3: Facts & Project -->
+        <div id="tab-facts" class="tab-panel">
+          <div class="grid">
+            <div class="card">
+              <h3>Why London Hedgehogs Need Help</h3>
+              <p>Urban hedgehog populations in the UK have declined sharply due to solid garden fencing blocking foraging routes, habitat fragmentation, and busy roads.</p>
+            </div>
+            <div class="card">
+              <h3>Our FLL Innovation Project</h3>
+              <p>Cyber Cacti Robotics combines environmental sensors, wildlife-safe monitoring, and public awareness tools to help London communities protect local hedgehogs.</p>
+            </div>
+            <div class="card">
+              <h3>Did You Know?</h3>
+              <p>A single hedgehog can travel up to 2 km in a single night searching for beetles, worms, and caterpillars—making connected gardens essential!</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About Cyber Cacti Robotics</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>🤖 Autonomous Robotics</h3>
+          <p>We design, build, and program autonomous LEGO robots for FIRST LEGO League missions using teamwork and iterative engineering.</p>
+        </div>
+        <div class="card">
+          <h3>🌿 Environment + Tech</h3>
+          <p>Based in London, UK, we believe robotics and software should solve real-world ecological challenges in our own neighbourhoods.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="contact-box">
+        <h2>Get in Touch</h2>
+        <p>Questions about our FLL team or urban hedgehog conservation? Email us anytime.</p>
+        <a href="mailto:cybercactirobotics@gmail.com" class="btn btn-primary">cybercactirobotics@gmail.com</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Cyber Cacti Robotics • London, UK • <a href="https://github.com" target="_blank" rel="noopener">GitHub Organization</a></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
