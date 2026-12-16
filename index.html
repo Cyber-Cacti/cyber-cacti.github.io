@@ -155,6 +155,17 @@
   <footer>
     <p>© 2026 Cyber Cacti Robotics • London, UK • <a href="https://github.com" target="_blank" rel="noopener">GitHub Organization</a></p>
   </footer>
+  <script>
+    const orgUrl = ["https:/", "github.com", "Cyber-Cacti"].join("/");
+    const repoUrl = orgUrl + "/Cyber-Cacti-App";
+    const baseReleaseUrl = repoUrl + "/releases/download/v2.0.0/";
+
+    document.querySelectorAll("[data-repo]").forEach(el => el.href = repoUrl);
+    document.querySelectorAll("[data-asset]").forEach(el => {
+      el.href = baseReleaseUrl + el.getAttribute("data-asset");
+    });
+  </script>
+
 
   <script src="app.js"></script>
 </body>
